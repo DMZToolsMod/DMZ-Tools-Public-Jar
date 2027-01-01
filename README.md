@@ -14,6 +14,12 @@ You need Minecraft 1.20.2 and Forge 48.1.0 or newer. Nothing to install on the s
 
 Only download the mod from this page.
 
+## Updates
+
+The mod checks for a new version when the game starts and tells you in the chat. Open **Settings > Updates**, read what's new and click **Update**. It downloads the new version from this page and installs it when you close the game, or right away with **Restart and install**.
+
+Nothing is downloaded without a click. You can turn off **Check at startup** on the same page.
+
 ## What it does
 
 ### Combat
@@ -54,6 +60,6 @@ Posts, scores, looks and emotes go through a small server run by the author of t
 
 Open an [issue](https://github.com/DMZToolsMod/DMZ-Tools-Unofficial/issues). For a bug, use **Settings > Updates > Copy bug report** in the mod, paste it, and say what happened.
 
-## Credits and license
+## License
 
-Copyright (c) 2026 Tekila. All rights reserved. You can use the mod for free and show it in videos or streams. Please link to this page instead of sharing the jar. The full license is inside the jar.
+Copyright (c) 2026 Tekila. All rights reserved. You can use the mod for free and show it in videos or streams. Please link to this page instead of sharing the jar. The full license is in the [LICENSE](LICENSE) file.
